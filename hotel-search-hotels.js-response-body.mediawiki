@@ -1,0 +1,470 @@
+`{
+  "MatchingHotelCount": "130",
+  "HotelCount": "10",
+  "HotelInfoList": {
+    "HotelInfo": [
+      {
+        "HotelID": "2163007",
+        "Name": "Four Seasons Hotel Seattle",
+        "Location": {
+          "StreetAddress": "99 Union St",
+          "City": "Seattle",
+          "Province": "WA",
+          "Country": "USA",
+          "GeoLocation": {
+            "Latitude": "47.60772",
+            "Longitude": "-122.33936"
+          }
+        },
+        "Description": "Offering modern luxury in an ideal downtown setting, Four Seasons Hotel Seattle is across from the Seattle Art Museum, 1 block from the Pike Place Market, and a five-minute walk from the waterfront.",
+        "FeaturedOffer": {
+          "Price": {
+            "BaseRate": {
+              "Value": "319.20",
+              "Currency": "USD"
+            },
+            "TaxRcAndFees": {
+              "Value": "51.80",
+              "Currency": "USD"
+            },
+            "TotalRate": {
+              "Value": "371.00",
+              "Currency": "USD"
+            }
+          },
+          "CheckInDate": "2016-02-04",
+          "LengthOfStay": "3",
+          "DetailsUrl": "http://www.expedia.com/go/hotel/info/2163007/2016-02-04/2016-02-07?NumRooms=1&NumAdult-Room1=2&tpid=1&eapid=0&langid=1033"
+        },
+        "DetailsUrl": "http://www.expedia.com/go/hotel/info/2163007/0/0?tpid=1&eapid=0&langid=1033",
+        "StarRating": "5.0",
+        "ThumbnailUrl": "https://images.trvl-media.com/hotels/3000000/2170000/2163100/2163007/2163007_15_t.jpg",
+        "GuestRating": "4.8",
+        "GuestReviewCount": "264",
+        "AmenityList": {
+          "Amenity": [
+            "High-speed Internet",
+            "Swimming pool"
+          ]
+        }
+      },
+      {
+        "HotelID": "20230",
+        "Name": "Fairmont Olympic Hotel",
+        "Location": {
+          "StreetAddress": "411 University St",
+          "City": "Seattle",
+          "Province": "WA",
+          "Country": "USA",
+          "GeoLocation": {
+            "Latitude": "47.60831",
+            "Longitude": "-122.33481"
+          }
+        },
+        "Description": "Built on the original site of the University of Washington, this grand hotel is just a few blocks from the Seattle Art Museum, Pacific Place shops, the Pike Place Market, and the convention center.",
+        "FeaturedOffer": {
+          "Price": {
+            "BaseRate": {
+              "Value": "175.27",
+              "Currency": "USD"
+            },
+            "TaxRcAndFees": {
+              "Value": "29.34",
+              "Currency": "USD"
+            },
+            "TotalRate": {
+              "Value": "204.61",
+              "Currency": "USD"
+            }
+          },
+          "CheckInDate": "2016-02-12",
+          "LengthOfStay": "3",
+          "DetailsUrl": "http://www.expedia.com/go/hotel/info/20230/2016-02-12/2016-02-15?NumRooms=1&NumAdult-Room1=2&tpid=1&eapid=0&langid=1033",
+          "Promotion": {
+            "Amount": {
+              "Value": "63.73",
+              "Currency": "USD"
+            }
+          }
+        },
+        "DetailsUrl": "http://www.expedia.com/go/hotel/info/20230/0/0?tpid=1&eapid=0&langid=1033",
+        "StarRating": "5.0",
+        "ThumbnailUrl": "https://images.trvl-media.com/hotels/1000000/30000/20300/20230/20230_115_t.jpg",
+        "GuestRating": "4.6",
+        "GuestReviewCount": "2000",
+        "AmenityList": {
+          "Amenity": [
+            "Swimming pool",
+            "High-speed Internet"
+          ]
+        }
+      },
+      {
+        "HotelID": "1495139",
+        "Name": "Hotel 1000",
+        "Location": {
+          "StreetAddress": "1000 1st Ave",
+          "City": "Seattle",
+          "Province": "WA",
+          "Country": "USA",
+          "GeoLocation": {
+            "Latitude": "47.60477",
+            "Longitude": "-122.33631"
+          }
+        },
+        "Description": "The Pike Place Market, Seattle Art Museum, Financial District, and Seattle&#39;s attraction-filled waterfront are all within 2 blocks of this stylish contemporary hotel on bustling First Avenue.  ",
+        "FeaturedOffer": {
+          "Price": {
+            "BaseRate": {
+              "Value": "217.50",
+              "Currency": "USD"
+            },
+            "TaxRcAndFees": {
+              "Value": "35.93",
+              "Currency": "USD"
+            },
+            "TotalRate": {
+              "Value": "253.43",
+              "Currency": "USD"
+            }
+          },
+          "CheckInDate": "2016-02-05",
+          "LengthOfStay": "3",
+          "DetailsUrl": "http://www.expedia.com/go/hotel/info/1495139/2016-02-05/2016-02-08?NumRooms=1&NumAdult-Room1=2&tpid=1&eapid=0&langid=1033"
+        },
+        "DetailsUrl": "http://www.expedia.com/go/hotel/info/1495139/0/0?tpid=1&eapid=0&langid=1033",
+        "StarRating": "4.5",
+        "ThumbnailUrl": "https://images.trvl-media.com/hotels/2000000/1500000/1495200/1495139/1495139_118_t.jpg",
+        "GuestRating": "4.8",
+        "GuestReviewCount": "1726",
+        "AmenityList": {
+          "Amenity": "High-speed Internet"
+        }
+      },
+      {
+        "HotelID": "41884",
+        "Name": "Hotel Bellevue",
+        "Location": {
+          "StreetAddress": "11200 SE 6th St",
+          "City": "Bellevue",
+          "Province": "WA",
+          "Country": "USA",
+          "GeoLocation": {
+            "Latitude": "47.60461",
+            "Longitude": "-122.19071"
+          }
+        },
+        "Description": "Set on nine acres in the heart of Bellevue, this boutique garden retreat is mere blocks from shops at Bravern and minutes from Bellevue Square Mall. Seattle and other regional attractions are easily accessible.",
+        "FeaturedOffer": {
+          "Price": {
+            "BaseRate": {
+              "Value": "246.33",
+              "Currency": "USD"
+            },
+            "TaxRcAndFees": {
+              "Value": "35.47",
+              "Currency": "USD"
+            },
+            "TotalRate": {
+              "Value": "281.80",
+              "Currency": "USD"
+            }
+          },
+          "CheckInDate": "2016-01-29",
+          "LengthOfStay": "3",
+          "DetailsUrl": "http://www.expedia.com/go/hotel/info/41884/2016-01-29/2016-02-01?NumRooms=1&NumAdult-Room1=2&tpid=1&eapid=0&langid=1033"
+        },
+        "DetailsUrl": "http://www.expedia.com/go/hotel/info/41884/0/0?tpid=1&eapid=0&langid=1033",
+        "StarRating": "4.5",
+        "ThumbnailUrl": "https://images.trvl-media.com/hotels/1000000/50000/41900/41884/41884_89_t.jpg",
+        "GuestRating": "4.7",
+        "GuestReviewCount": "532",
+        "AmenityList": {
+          "Amenity": [
+            "High-speed Internet",
+            "Swimming pool"
+          ]
+        }
+      },
+      {
+        "HotelID": "1627321",
+        "Name": "The Heathman Hotel",
+        "Location": {
+          "StreetAddress": "220 Kirkland Ave",
+          "City": "Kirkland",
+          "Province": "WA",
+          "Country": "USA",
+          "GeoLocation": {
+            "Latitude": "47.67559",
+            "Longitude": "-122.20411"
+          }
+        },
+        "Description": "Located in the heart of Kirkland, this romantic hotel is within a 5-minute walk of Kirkland Performance Center and Marina Park. Heritage Hall and Kirkland Parkplace are also within 10 minutes. ",
+        "FeaturedOffer": {
+          "Price": {
+            "BaseRate": {
+              "Value": "169.15",
+              "Currency": "USD"
+            },
+            "TaxRcAndFees": {
+              "Value": "20.98",
+              "Currency": "USD"
+            },
+            "TotalRate": {
+              "Value": "190.13",
+              "Currency": "USD"
+            }
+          },
+          "CheckInDate": "2016-01-29",
+          "LengthOfStay": "3",
+          "DetailsUrl": "http://www.expedia.com/go/hotel/info/1627321/2016-01-29/2016-02-01?NumRooms=1&NumAdult-Room1=2&tpid=1&eapid=0&langid=1033",
+          "Promotion": {
+            "Amount": {
+              "Value": "29.85",
+              "Currency": "USD"
+            }
+          }
+        },
+        "DetailsUrl": "http://www.expedia.com/go/hotel/info/1627321/0/0?tpid=1&eapid=0&langid=1033",
+        "StarRating": "4.0",
+        "ThumbnailUrl": "https://images.trvl-media.com/hotels/2000000/1630000/1627400/1627321/1627321_98_t.jpg",
+        "GuestRating": "4.6",
+        "GuestReviewCount": "354",
+        "AmenityList": {
+          "Amenity": "High-speed Internet"
+        }
+      },
+      {
+        "HotelID": "1509734",
+        "Name": "Pan Pacific Seattle",
+        "Location": {
+          "StreetAddress": "2125 Terry Avenue",
+          "City": "Seattle",
+          "Province": "WA",
+          "Country": "USA",
+          "GeoLocation": {
+            "Latitude": "47.61805",
+            "Longitude": "-122.33645"
+          }
+        },
+        "Description": "This Seattle hotel is situated above a Whole Foods Market on the edge of downtown, 4 blocks from downtown shopping, a half mile from Seattle Center and within a mile of Pike Place Market. The New Chihully Museum of Glass is also within easy reach.",
+        "FeaturedOffer": {
+          "Price": {
+            "BaseRate": {
+              "Value": "171.42",
+              "Currency": "USD"
+            },
+            "TaxRcAndFees": {
+              "Value": "28.74",
+              "Currency": "USD"
+            },
+            "TotalRate": {
+              "Value": "200.16",
+              "Currency": "USD"
+            }
+          },
+          "CheckInDate": "2016-02-05",
+          "LengthOfStay": "3",
+          "DetailsUrl": "http://www.expedia.com/go/hotel/info/1509734/2016-02-05/2016-02-08?NumRooms=1&NumAdult-Room1=2&tpid=1&eapid=0&langid=1033",
+          "Promotion": {
+            "Amount": {
+              "Value": "30.25",
+              "Currency": "USD"
+            }
+          }
+        },
+        "DetailsUrl": "http://www.expedia.com/go/hotel/info/1509734/0/0?tpid=1&eapid=0&langid=1033",
+        "StarRating": "4.0",
+        "ThumbnailUrl": "https://images.trvl-media.com/hotels/2000000/1510000/1509800/1509734/1509734_205_t.jpg",
+        "GuestRating": "4.7",
+        "GuestReviewCount": "1636",
+        "AmenityList": {
+          "Amenity": "High-speed Internet"
+        }
+      },
+      {
+        "HotelID": "104382",
+        "Name": "Woodmark Hotel and Still Spa",
+        "Location": {
+          "StreetAddress": "1200 Carillon Pt",
+          "City": "Kirkland",
+          "Province": "WA",
+          "Country": "USA",
+          "GeoLocation": {
+            "Latitude": "47.65755",
+            "Longitude": "-122.20648"
+          }
+        },
+        "Description": "This waterfront boutique hotel is 3 miles (4.8 kilometers) from the high-tech Bellevue corridor and 15 minutes east of the attractions of downtown Seattle.",
+        "FeaturedOffer": {
+          "Price": {
+            "BaseRate": {
+              "Value": "183.20",
+              "Currency": "USD"
+            },
+            "TaxRcAndFees": {
+              "Value": "22.71",
+              "Currency": "USD"
+            },
+            "TotalRate": {
+              "Value": "205.91",
+              "Currency": "USD"
+            }
+          },
+          "CheckInDate": "2016-02-14",
+          "LengthOfStay": "3",
+          "DetailsUrl": "http://www.expedia.com/go/hotel/info/104382/2016-02-14/2016-02-17?NumRooms=1&NumAdult-Room1=2&tpid=1&eapid=0&langid=1033",
+          "Promotion": {
+            "Amount": {
+              "Value": "45.80",
+              "Currency": "USD"
+            }
+          }
+        },
+        "DetailsUrl": "http://www.expedia.com/go/hotel/info/104382/0/0?tpid=1&eapid=0&langid=1033",
+        "StarRating": "4.0",
+        "ThumbnailUrl": "https://images.trvl-media.com/hotels/1000000/110000/104400/104382/104382_83_t.jpg",
+        "GuestRating": "4.7",
+        "GuestReviewCount": "590",
+        "AmenityList": {
+          "Amenity": "High-speed Internet"
+        }
+      },
+      {
+        "HotelID": "546475",
+        "Name": "Grand Hyatt Seattle",
+        "Location": {
+          "StreetAddress": "721 Pine St",
+          "City": "Seattle",
+          "Province": "WA",
+          "Country": "USA",
+          "GeoLocation": {
+            "Latitude": "47.61271",
+            "Longitude": "-122.33407"
+          }
+        },
+        "Description": "This 30-story downtown Seattle hotel is two blocks from the upscale Pacific Place Mall and within seven blocks of cultural attractions. The hotel is adjacent to the Washington State Convention Center.",
+        "FeaturedOffer": {
+          "Price": {
+            "BaseRate": {
+              "Value": "179.00",
+              "Currency": "USD"
+            },
+            "TaxRcAndFees": {
+              "Value": "29.92",
+              "Currency": "USD"
+            },
+            "TotalRate": {
+              "Value": "208.92",
+              "Currency": "USD"
+            }
+          },
+          "CheckInDate": "2016-02-04",
+          "LengthOfStay": "3",
+          "DetailsUrl": "http://www.expedia.com/go/hotel/info/546475/2016-02-04/2016-02-07?NumRooms=1&NumAdult-Room1=2&tpid=1&eapid=0&langid=1033"
+        },
+        "DetailsUrl": "http://www.expedia.com/go/hotel/info/546475/0/0?tpid=1&eapid=0&langid=1033",
+        "StarRating": "4.0",
+        "ThumbnailUrl": "https://images.trvl-media.com/hotels/1000000/550000/546500/546475/546475_98_t.jpg",
+        "GuestRating": "4.6",
+        "GuestReviewCount": "1597",
+        "AmenityList": {
+          "Amenity": "High-speed Internet"
+        }
+      },
+      {
+        "HotelID": "36514",
+        "Name": "Inn at the Market",
+        "Location": {
+          "StreetAddress": "86 Pine St",
+          "City": "Seattle",
+          "Province": "WA",
+          "Country": "USA",
+          "GeoLocation": {
+            "Latitude": "47.60959",
+            "Longitude": "-122.34157"
+          }
+        },
+        "Description": "Located within downtown Seattle's historic Pike Place Market and surrounded by shops and cafés, Inn at the Market sits on a cobblestone street overlooking picturesque Elliott Bay and Puget Sound.  ",
+        "FeaturedOffer": {
+          "Price": {
+            "BaseRate": {
+              "Value": "211.50",
+              "Currency": "USD"
+            },
+            "TaxRcAndFees": {
+              "Value": "34.99",
+              "Currency": "USD"
+            },
+            "TotalRate": {
+              "Value": "246.49",
+              "Currency": "USD"
+            }
+          },
+          "CheckInDate": "2016-02-22",
+          "LengthOfStay": "3",
+          "DetailsUrl": "http://www.expedia.com/go/hotel/info/36514/2016-02-22/2016-02-25?NumRooms=1&NumAdult-Room1=2&tpid=1&eapid=0&langid=1033",
+          "Promotion": {
+            "Amount": {
+              "Value": "23.50",
+              "Currency": "USD"
+            }
+          }
+        },
+        "DetailsUrl": "http://www.expedia.com/go/hotel/info/36514/0/0?tpid=1&eapid=0&langid=1033",
+        "StarRating": "4.0",
+        "ThumbnailUrl": "https://images.trvl-media.com/hotels/1000000/40000/36600/36514/36514_95_t.jpg",
+        "GuestRating": "4.7",
+        "GuestReviewCount": "614",
+        "AmenityList": {
+          "Amenity": "High-speed Internet"
+        }
+      },
+      {
+        "HotelID": "2309333",
+        "Name": "Hyatt At Olive 8",
+        "Location": {
+          "StreetAddress": "1635 8th Ave",
+          "City": "Seattle",
+          "Province": "WA",
+          "Country": "USA",
+          "GeoLocation": {
+            "Latitude": "47.61328",
+            "Longitude": "-122.333277"
+          }
+        },
+        "Description": "This hotel is in downtown Seattle, a block from the Paramount Theatre, two blocks from Pacific Place shopping, and just over one-half mile from Pike Place Market.",
+        "FeaturedOffer": {
+          "Price": {
+            "BaseRate": {
+              "Value": "159.00",
+              "Currency": "USD"
+            },
+            "TaxRcAndFees": {
+              "Value": "26.80",
+              "Currency": "USD"
+            },
+            "TotalRate": {
+              "Value": "185.80",
+              "Currency": "USD"
+            }
+          },
+          "CheckInDate": "2016-02-06",
+          "LengthOfStay": "3",
+          "DetailsUrl": "http://www.expedia.com/go/hotel/info/2309333/2016-02-06/2016-02-09?NumRooms=1&NumAdult-Room1=2&tpid=1&eapid=0&langid=1033"
+        },
+        "DetailsUrl": "http://www.expedia.com/go/hotel/info/2309333/0/0?tpid=1&eapid=0&langid=1033",
+        "StarRating": "4.0",
+        "ThumbnailUrl": "https://images.trvl-media.com/hotels/3000000/2310000/2309400/2309333/2309333_82_t.jpg",
+        "GuestRating": "4.6",
+        "GuestReviewCount": "1590",
+        "AmenityList": {
+          "Amenity": [
+            "High-speed Internet",
+            "Swimming pool"
+          ]
+        }
+      }
+    ]
+  }
+}`
