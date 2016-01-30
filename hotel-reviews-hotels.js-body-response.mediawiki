@@ -1,0 +1,79 @@
+`{
+  "reviewSummaryCollection": {
+    "reviewSummary": [
+      {
+        "id": "2309333-expedia",
+        "hotelId": "2309333",
+        "totalReviewCnt": 673,
+        "avgOverallRating": 4.5735445,
+        "cleanliness": 4.741455,
+        "serviceAndStaff": 4.624069,
+        "roomComfort": 4.567607,
+        "hotelCondition": 4.658246,
+        "convenienceOfLocation": 4.627452,
+        "neighborhoodSatisfaction": 4.4705877,
+        "roomQuality": 0,
+        "targetedBrand": "Expedia",
+        "originSummary": [
+          {
+            "origin": "Expedia",
+            "reviewCnt": 673,
+            "recommendedPercent": 94.35364,
+            "avgOverallRating": 4.5735445,
+            "cleanliness": 4.741455,
+            "serviceAndStaff": 4.624069,
+            "roomComfort": 4.567607,
+            "hotelCondition": 4.658246,
+            "convenienceOfLocation": 4.627452,
+            "neighborhoodSatisfaction": 4.4705877,
+            "valueForMoney": 0,
+            "roomQuality": 0,
+            "categoryCounts": {
+              "Everyone": 510,
+              "BusinessTravelers": 21,
+              "Couples": 47,
+              "Families": 23,
+              "Other": 3
+            },
+            "languageCounts": {
+              "de": 11,
+              "nb": 1,
+              "ja": 14,
+              "en": 643,
+              "it": 1,
+              "fr": 2,
+              "nl": 1
+            }
+          }
+        ],
+        "recommendedPercent": 94.35364,
+        "valueForMoney": 0,
+        "categoryCounts": {
+          "Everyone": 510,
+          "BusinessTravelers": 21,
+          "Couples": 47,
+          "Families": 23,
+          "Other": 3
+        },
+        "languageCounts": {
+          "de": 11,
+          "nb": 1,
+          "ja": 14,
+          "en": 643,
+          "it": 1,
+          "fr": 2,
+          "nl": 1
+        },
+        "featuredReview": {
+          "reviewDate": "2016-01-25T00:03:53+00:00",
+          "rating": 5,
+          "reviewId": "56a5666971b5b309949ffd77",
+          "title": "",
+          "authorLocation": "",
+          "review": "Great location and all of the staff we encountered were super helpful and friendly.  They let us check in early which was an added bonus. We had a small issue with our TV and after they fixed it we were offered a bottle of wine or local beers. We chose a nice red blend. Room service food was also very good. We would stay here again. ",
+          "locale": "en_us"
+        }
+      }
+    ]
+  }
+}`
