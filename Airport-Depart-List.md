@@ -33,6 +33,8 @@ Johannesburg - JNB
 Cairo - CAI
 Moscow - SVO
 Sydney - SYD
+Prague - PRG
+Rome - FCO
 
 
 
